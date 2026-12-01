@@ -1,0 +1,41 @@
+=================================================================
+       COURIER PLANNING AND OPTIMIZATION SYSTEM
+=================================================================
+
+1) PARCEL PRIORITIZATION (MERGE SORT)
+P104: D            Priority=5 Deadline=09:00
+P101: A            Priority=5 Deadline=10:00
+P102: B            Priority=4 Deadline=09:30
+P106: F            Priority=4 Deadline=10:30
+P103: C            Priority=3 Deadline=11:00
+P105: E            Priority=2 Deadline=12:00
+
+2) OPTIMAL PACKING (0/1 KNAPSACK)
+Vehicle capacity: 15 kg
+Selected parcels:
+  P104 -> D | 3 kg | value 40
+  P101 -> A | 5 kg | value 60
+  P103 -> C | 7 kg | value 90
+Total weight: 15 kg
+Total selected value: 190
+
+3) DELIVERY ROUTE (DIJKSTRA + NEAREST NEIGHBOUR)
+Visit order: Warehouse -> A -> D -> C
+Total route distance: 15 km
+Shortest path for each leg:
+  Warehouse -> A: Warehouse -> A (4 km)
+  A -> D: A -> D (4 km)
+  D -> C: D -> C (7 km)
+
+4) ALGORITHM RUNTIME
+Merge Sort:       0.00001869 seconds
+Knapsack DP:      0.00002264 seconds
+Route planning:   0.00007381 seconds
+
+5) SUMMARY
+Parcels received: 6
+Parcels selected: 3
+Vehicle load: 15/15 kg
+Delivery stops: 3
+Estimated route: 15 km
+=================================================================
